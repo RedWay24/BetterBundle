@@ -1,0 +1,13 @@
+{
+  "criteria": {
+    "inv_changed": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "player": "rdw_bbl:p_has_bundle"
+      }
+    }
+  },
+  "rewards": {
+    "function": "rdw_bbl:f_better_bundle"
+  }
+}

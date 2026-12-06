@@ -1,9 +1,8 @@
 {
   "pack": {
     "description": "Improve the bundle by setting unstackable to occupy 16 slots instead of 64",
-    "pack_format": 107,
-    "min_format": [107, 1],
-    "max_format": [107, 1]
+    "min_format": 129,
+    "max_format": 129
   },
   "overlays": {
     "entries": [
